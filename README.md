@@ -73,6 +73,8 @@ The project was developed and tested using Wokwi.
 https://wokwi.com/projects/482856261803542529
 **Github Repository:**
 https://github.com/nikhitakiranr/ESP32-Integrated-IoT-Monitoring-System
+**Demo Video:**
+https://drive.google.com/file/d/15QddfkqTAytIJOLL8iLo--RvSkn4Z6jk/view?usp=sharing
 
 ## Important Note
 Medical readings and dosage values in this project are simulated for educational and demonstration purposes only. They are not intended for actual medical use.

@@ -4,6 +4,21 @@
 This project is an integrated IoT-based monitoring system developed using the ESP32 microcontroller and FreeRTOS. It combines multiple monitoring modules, MQTT communication, real-time data processing, and network failure management into a single system.
 
 The project is implemented and simulated using Wokwi.
+## Dataset
+
+The project includes a sample sensor dataset collected from the ESP32-based IoT monitoring system simulated in Wokwi.
+
+The dataset contains six sample records covering three monitoring categories:
+
+- **Medical Data:** Heart rate, SpO₂, body temperature, ECG and blood pressure.
+- **Facility Data:** Room temperature, humidity, oxygen level and Air Quality Index (AQI).
+- **Electrical Data:** Voltage ADC and current ADC readings.
+
+**Dataset file:** https://drive.google.com/drive/folders/1bCsf7sLdbnvHwPadXoLdG9CIdLnKmL5-?usp=sharing
+
+**Data Source:** Wokwi ESP32 simulation.
+
+**Note:** All readings are simulated values used for project demonstration and testing. They are not real patient or hospital measurements.
 
 ## Project Objectives
 - Develop a multi-sensor monitoring system using FreeRTOS.
